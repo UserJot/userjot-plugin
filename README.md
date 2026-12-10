@@ -19,7 +19,7 @@ Sign in with your UserJot account, pick a workspace, and click Allow. There is n
 
 ## What it covers
 
-The server has 98 tools for one workspace:
+The server has 109 tools for one workspace:
 
 - **Support conversations.** List the conversations waiting on your team, read the full timeline, reply to customers, leave internal notes, assign, resolve and reopen.
 - **Help center.** Search, write, edit, organize, publish and unpublish articles and collections.
