@@ -19,10 +19,10 @@ Sign in with your UserJot account, pick a workspace, and click Allow. There is n
 
 ## What it covers
 
-The server has 109 tools for one workspace:
+The server covers your whole workspace:
 
-- **Support conversations.** List the conversations waiting on your team, read the full timeline, reply to customers, leave internal notes, assign, resolve and reopen.
-- **Help center.** Search, write, edit, organize, publish and unpublish articles and collections.
+- **Support conversations.** List the conversations waiting on your team, read the full timeline, save drafts, reply to customers, leave internal notes, assign, resolve and reopen.
+- **Help center.** Search, write, edit, organize, publish and unpublish Markdown articles and collections.
 - **Feedback and feature requests.** Search by board, status, tag or author, see who voted, find similar posts, merge duplicates, comment, and change a request's status on the public roadmap.
 - **Changelog.** Draft, edit, schedule and publish entries, and link each one to the requests it shipped.
 - **Customers and companies.** Look up, list, sync and update the people and companies behind the feedback.
@@ -62,8 +62,28 @@ Then run `/mcp`, choose `userjot`, and sign in.
 
 To add the server without the skills:
 
-```
+```bash
 claude mcp add --transport http --scope user userjot https://api.userjot.com/v1/mcp
+```
+
+### Cursor
+
+In UserJot, open `Settings` → `MCP & API` and click **Add to Cursor**. Or add the server to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (project) and sign in over OAuth:
+
+```json
+{
+  "mcpServers": {
+    "userjot": {
+      "url": "https://api.userjot.com/v1/mcp"
+    }
+  }
+}
+```
+
+### Codex
+
+```bash
+codex mcp add userjot --url https://api.userjot.com/v1/mcp
 ```
 
 ### Other clients
@@ -71,11 +91,11 @@ claude mcp add --transport http --scope user userjot https://api.userjot.com/v1/
 | Client | Guide |
 | --- | --- |
 | Claude (web, desktop, mobile) | [Common setup](https://feedback.userjot.com/help/articles/mcp-common-setup) |
-| ChatGPT | [ChatGPT](https://feedback.userjot.com/help/articles/mcp-chatgpt) |
-| Cursor | [Cursor](https://feedback.userjot.com/help/articles/mcp-cursor) |
-| Codex | [Codex](https://feedback.userjot.com/help/articles/mcp-codex) |
+| ChatGPT | [ChatGPT MCP setup](https://feedback.userjot.com/help/articles/mcp-chatgpt) |
+| Cursor | [Cursor MCP setup](https://feedback.userjot.com/help/articles/mcp-cursor) |
+| Codex | [Codex MCP setup](https://feedback.userjot.com/help/articles/mcp-codex) |
 | Gemini CLI | [Common setup](https://feedback.userjot.com/help/articles/mcp-common-setup) |
-| Windsurf | [Windsurf](https://feedback.userjot.com/help/articles/mcp-windsurf) |
+| Windsurf | [Windsurf MCP setup](https://feedback.userjot.com/help/articles/mcp-windsurf) |
 
 Any other client that speaks remote HTTP MCP works with the server URL above. Clients that cannot sign in with OAuth can send an API token from `Settings` → `MCP & API` as `Authorization: Bearer YOUR_TOKEN`.
 
@@ -100,6 +120,7 @@ The server itself is part of UserJot and is not in this repo.
 
 ## Links
 
+- MCP overview: https://userjot.com/mcp
 - MCP documentation: https://feedback.userjot.com/help/articles/mcp-overview
 - Help center: https://feedback.userjot.com/help
 - Privacy policy: https://userjot.com/privacy
