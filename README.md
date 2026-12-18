@@ -1,5 +1,7 @@
 # UserJot MCP server and plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-userjot-userjot-plugin-59b0114b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-userjot-userjot-plugin-59b0114b)
+
 [UserJot](https://userjot.com) is customer support, a help center, feedback boards, a roadmap and a changelog for SaaS teams. Its MCP server lets an AI assistant work in your UserJot workspace: answer support conversations, write help articles, triage feature requests, and publish changelog entries.
 
 It is one remote server with nothing to install locally:
